@@ -27,6 +27,20 @@ Welcome to the Machine-learning Module -Linear-regression--BoomBikes wiki!
 13.These interpretations help us derive meaningful insights in the bike rental market and the behaviour of the people. One of the recommendations based on this model are that there should be aggressive marketing in the summer and spring season to drive up rentals. Since the summer months also show low rental levels, a strong marketing strategy for the first 6 months of the year can assist in driving up the rental numbers. There has to be an approach required to introduce more users on days where the weather is less clear, perhaps with incentives or strategic deals. Rentals were more in 2019 than 2018 which suggests that over time more people would be exposed to this idea and there has to a strong analysis done to retain the repeat customers. 
 14. Concepts such as EDA, p-value, VIF, RFE were used and model building was done using stats models library
 
+
+##[Technologies Used](https://github.com/lavanyaravilla/Machine-learning_Linear-regression--BoomBikes/wiki/Home/_edit)
+
+* pandas
+* seaborn
+* matplotlib
+* statsmodels
+* sci-kit learn
+* numpy
+
+##[Contact](https://github.com/lavanyaravilla/Machine-learning_Linear-regression--BoomBikes/wiki/Home/_edit)
+
+Created by [@lavanyaravilla] - feel free to contact me!
+
 <!-- You don't have to answer all the questions - just the ones relevant to your project. -->
 
 
